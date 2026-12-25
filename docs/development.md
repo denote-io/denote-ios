@@ -56,12 +56,17 @@ tests use it, so do not run them on a device with notes you want to keep.
 ## Signing
 
 The project has no team. Put yours in `Config/Local.xcconfig`, as the
-[README](../README.md#run-it) shows. The background task identifier in `Config/Info.plist`
+[README](../README.md#build-it) shows. The background task identifier in `Config/Info.plist`
 does not have to match your app ID.
 
 `scripts/build-ipa.sh` builds `build/Denote.ipa` without a signature. It cannot be
-installed until it is signed. CI attaches the same file to each run, as proof that the
-device build works.
+installed until it is signed. CI attaches the same file to each run.
+
+## Release
+
+Raise `MARKETING_VERSION` in `Config/Shared.xcconfig` in a pull request. When it is merged,
+the Release workflow runs CI and publishes the IPA that CI built as a pre-release, with a
+checksum and a build attestation. A merge that leaves the version alone releases nothing.
 
 ## The shared Rust code
 

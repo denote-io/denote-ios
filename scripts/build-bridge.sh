@@ -14,7 +14,7 @@ if ! command -v cargo >/dev/null; then
   echo "error: Rust is missing. Install it from https://rustup.rs" >&2
   exit 1
 fi
-if command -v rustup >/dev/null && ! rustup target list --installed | grep -qx "$target"; then
+if command -v rustup >/dev/null && ! grep -qx "$target" <<<"$(rustup target list --installed)"; then
   echo "error: run: rustup target add $target" >&2
   exit 1
 fi

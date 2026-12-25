@@ -7,7 +7,7 @@ Denote's end-to-end encrypted sync. Native Swift and SwiftUI.
 > [!WARNING]
 > **Work in progress, alpha quality.** Expect bugs and missing features, and keep a copy
 > of notes you care about. The app is not signed or notarized by Apple, and it is not on
-> the App Store or TestFlight. To run it, you build it yourself. So far it is tested in
+> the App Store or TestFlight. You sign it yourself to install it. So far it is tested in
 > the iOS Simulator only, not on a physical device.
 
 <p>
@@ -43,7 +43,22 @@ Denote's end-to-end encrypted sync. Native Swift and SwiftUI.
   again ([why](docs/sync.md#when-the-computers-address-changes)).
 - iOS decides when an app may sync in the background, so open Denote to be sure.
 
-## Run it
+## Install it
+
+Each [release](https://github.com/denote-io/denote-ios/releases) has an unsigned `.ipa` for
+iOS and iPadOS 26 or newer. Opening it on an iPhone does nothing useful: iOS runs only
+signed apps. Two ways to sign it with your own free Apple Account:
+
+- **With a sideloading tool** on a computer, such as [AltStore](https://altstore.io) or
+  [Sideloadly](https://sideloadly.io). Give it the `.ipa` and your device. These tools are
+  not part of Denote, and installing Denote with them is not tested yet.
+- **With Xcode** on a Mac: [build it yourself](#build-it).
+
+iOS then asks you to turn on Developer Mode and to trust your account, both in Settings.
+Apps signed with a free account stop opening after 7 days, until you sign them again.
+Install the new copy over the old one: deleting the app deletes its vaults.
+
+## Build it
 
 You need a Mac with Xcode 26 or newer, [Rust](https://rustup.rs), and an iPhone or iPad
 with iOS 26 or newer, or a simulator.
@@ -67,8 +82,7 @@ DEVELOPMENT_TEAM = ABCDE12345
 DENOTE_BUNDLE_ID = com.example.denote
 ```
 
-Then choose the device in Xcode and press Run. Apps signed with a free account stop
-opening after 7 days; run it again from Xcode to renew it. Your vaults stay.
+Then choose the device in Xcode and press Run. Run it again to renew it after 7 days.
 
 ## How it is built
 
