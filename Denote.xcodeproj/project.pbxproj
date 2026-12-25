@@ -1,0 +1,428 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+		DE07E00000000000000000A0 /* Markdown in Frameworks */ = {
+			isa = PBXBuildFile;
+			productRef = DE07E00000000000000000A1 /* Markdown */;
+		};
+		DE07E0000000000000000010 /* Denote.app */ = {
+			isa = PBXFileReference;
+			explicitFileType = wrapper.application;
+			includeInIndex = 0;
+			path = Denote.app;
+			sourceTree = BUILT_PRODUCTS_DIR;
+		};
+		DE07E0000000000000000011 /* App */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = App;
+			sourceTree = "<group>";
+		};
+		DE07E0000000000000000012 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DE07E0000000000000000013 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				DE07E00000000000000000A0 /* Markdown in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DE07E0000000000000000014 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DE07E0000000000000000001 /* Denote */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = DE07E0000000000000000016 /* Build configuration list for Denote */;
+			buildPhases = (
+				DE07E00000000000000000B0 /* Build the Rust bridge */,
+				DE07E0000000000000000012 /* Sources */,
+				DE07E0000000000000000013 /* Frameworks */,
+				DE07E0000000000000000014 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				DE07E0000000000000000011 /* App */,
+			);
+			name = Denote;
+			packageProductDependencies = (
+				DE07E00000000000000000A1 /* Markdown */,
+			);
+			productName = Denote;
+			productReference = DE07E0000000000000000010 /* Denote.app */;
+			productType = "com.apple.product-type.application";
+		};
+		DE07E0000000000000000018 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = DE07E00000000000000000C2 /* App.xcconfig */;
+			buildSettings = {
+			};
+			name = Debug;
+		};
+		DE07E0000000000000000019 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = DE07E00000000000000000C2 /* App.xcconfig */;
+			buildSettings = {
+			};
+			name = Release;
+		};
+		DE07E0000000000000000016 /* Build configuration list for Denote */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				DE07E0000000000000000018 /* Debug */,
+				DE07E0000000000000000019 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		DE07E0000000000000000020 /* DenoteTests.xctest */ = {
+			isa = PBXFileReference;
+			explicitFileType = wrapper.cfbundle;
+			includeInIndex = 0;
+			path = DenoteTests.xctest;
+			sourceTree = BUILT_PRODUCTS_DIR;
+		};
+		DE07E0000000000000000021 /* Tests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Tests;
+			sourceTree = "<group>";
+		};
+		DE07E0000000000000000022 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DE07E0000000000000000023 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DE07E0000000000000000024 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DE07E0000000000000000002 /* DenoteTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = DE07E0000000000000000026 /* Build configuration list for DenoteTests */;
+			buildPhases = (
+				DE07E0000000000000000022 /* Sources */,
+				DE07E0000000000000000023 /* Frameworks */,
+				DE07E0000000000000000024 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				DE07E0000000000000000025 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				DE07E0000000000000000021 /* Tests */,
+			);
+			name = DenoteTests;
+			productName = DenoteTests;
+			productReference = DE07E0000000000000000020 /* DenoteTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		DE07E0000000000000000025 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = DE07E0000000000000000001 /* Denote */;
+			targetProxy = DE07E0000000000000000027 /* PBXContainerItemProxy */;
+		};
+		DE07E0000000000000000027 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = DE07E00000000000000000F0 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = DE07E0000000000000000001;
+			remoteInfo = Denote;
+		};
+		DE07E0000000000000000028 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				PRODUCT_BUNDLE_IDENTIFIER = "$(DENOTE_BUNDLE_ID).tests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Denote.app/Denote";
+			};
+			name = Debug;
+		};
+		DE07E0000000000000000029 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				PRODUCT_BUNDLE_IDENTIFIER = "$(DENOTE_BUNDLE_ID).tests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Denote.app/Denote";
+			};
+			name = Release;
+		};
+		DE07E0000000000000000026 /* Build configuration list for DenoteTests */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				DE07E0000000000000000028 /* Debug */,
+				DE07E0000000000000000029 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		DE07E0000000000000000030 /* DenoteUITests.xctest */ = {
+			isa = PBXFileReference;
+			explicitFileType = wrapper.cfbundle;
+			includeInIndex = 0;
+			path = DenoteUITests.xctest;
+			sourceTree = BUILT_PRODUCTS_DIR;
+		};
+		DE07E0000000000000000031 /* UITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = UITests;
+			sourceTree = "<group>";
+		};
+		DE07E0000000000000000032 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DE07E0000000000000000033 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DE07E0000000000000000034 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DE07E0000000000000000003 /* DenoteUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = DE07E0000000000000000036 /* Build configuration list for DenoteUITests */;
+			buildPhases = (
+				DE07E0000000000000000032 /* Sources */,
+				DE07E0000000000000000033 /* Frameworks */,
+				DE07E0000000000000000034 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				DE07E0000000000000000035 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				DE07E0000000000000000031 /* UITests */,
+			);
+			name = DenoteUITests;
+			productName = DenoteUITests;
+			productReference = DE07E0000000000000000030 /* DenoteUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+		DE07E0000000000000000035 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = DE07E0000000000000000001 /* Denote */;
+			targetProxy = DE07E0000000000000000037 /* PBXContainerItemProxy */;
+		};
+		DE07E0000000000000000037 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = DE07E00000000000000000F0 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = DE07E0000000000000000001;
+			remoteInfo = Denote;
+		};
+		DE07E0000000000000000038 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				PRODUCT_BUNDLE_IDENTIFIER = "$(DENOTE_BUNDLE_ID).uitests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TEST_TARGET_NAME = Denote;
+			};
+			name = Debug;
+		};
+		DE07E0000000000000000039 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				PRODUCT_BUNDLE_IDENTIFIER = "$(DENOTE_BUNDLE_ID).uitests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TEST_TARGET_NAME = Denote;
+			};
+			name = Release;
+		};
+		DE07E0000000000000000036 /* Build configuration list for DenoteUITests */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				DE07E0000000000000000038 /* Debug */,
+				DE07E0000000000000000039 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		DE07E00000000000000000B0 /* Build the Rust bridge */ = {
+			isa = PBXShellScriptBuildPhase;
+			alwaysOutOfDate = 1;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputPaths = (
+			);
+			name = "Build the Rust bridge";
+			outputPaths = (
+				"$(BUILT_PRODUCTS_DIR)/libdenote_ios_bridge.a",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/bash;
+			shellScript = "\"$SRCROOT/scripts/build-bridge.sh\"\n";
+		};
+		DE07E00000000000000000A1 /* Markdown */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = DE07E00000000000000000A2 /* swift-markdown */;
+			productName = Markdown;
+		};
+		DE07E00000000000000000A2 /* swift-markdown */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/swiftlang/swift-markdown";
+			requirement = {
+				kind = upToNextMinorVersion;
+				minimumVersion = 0.9.0;
+			};
+		};
+		DE07E00000000000000000C1 /* Shared.xcconfig */ = {
+			isa = PBXFileReference;
+			lastKnownFileType = text.xcconfig;
+			path = Shared.xcconfig;
+			sourceTree = "<group>";
+		};
+		DE07E00000000000000000C2 /* App.xcconfig */ = {
+			isa = PBXFileReference;
+			lastKnownFileType = text.xcconfig;
+			path = App.xcconfig;
+			sourceTree = "<group>";
+		};
+		DE07E00000000000000000C3 /* Info.plist */ = {
+			isa = PBXFileReference;
+			lastKnownFileType = text.plist.xml;
+			path = Info.plist;
+			sourceTree = "<group>";
+		};
+		DE07E00000000000000000C0 /* Config */ = {
+			isa = PBXGroup;
+			children = (
+				DE07E00000000000000000C1 /* Shared.xcconfig */,
+				DE07E00000000000000000C2 /* App.xcconfig */,
+				DE07E00000000000000000C3 /* Info.plist */,
+			);
+			path = Config;
+			sourceTree = "<group>";
+		};
+		DE07E00000000000000000D0 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				DE07E0000000000000000010 /* Denote.app */,
+				DE07E0000000000000000020 /* DenoteTests.xctest */,
+				DE07E0000000000000000030 /* DenoteUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		DE07E00000000000000000D1 /* Root */ = {
+			isa = PBXGroup;
+			children = (
+				DE07E0000000000000000011 /* App */,
+				DE07E0000000000000000021 /* Tests */,
+				DE07E0000000000000000031 /* UITests */,
+				DE07E00000000000000000C0 /* Config */,
+				DE07E00000000000000000D0 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		DE07E00000000000000000E1 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = DE07E00000000000000000C1 /* Shared.xcconfig */;
+			buildSettings = {
+				ENABLE_TESTABILITY = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				ONLY_ACTIVE_ARCH = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		DE07E00000000000000000E2 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = DE07E00000000000000000C1 /* Shared.xcconfig */;
+			buildSettings = {
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		DE07E00000000000000000E0 /* Build configuration list for the project */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				DE07E00000000000000000E1 /* Debug */,
+				DE07E00000000000000000E2 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		DE07E00000000000000000F0 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastUpgradeCheck = 2730;
+				TargetAttributes = {
+					DE07E0000000000000000002 = {
+						TestTargetID = DE07E0000000000000000001;
+					};
+					DE07E0000000000000000003 = {
+						TestTargetID = DE07E0000000000000000001;
+					};
+				};
+			};
+			buildConfigurationList = DE07E00000000000000000E0 /* Build configuration list for the project */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = DE07E00000000000000000D1;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				DE07E00000000000000000A2 /* swift-markdown */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = DE07E00000000000000000D0 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				DE07E0000000000000000001 /* Denote */,
+				DE07E0000000000000000002 /* DenoteTests */,
+				DE07E0000000000000000003 /* DenoteUITests */,
+			);
+		};
+	};
+	rootObject = DE07E00000000000000000F0 /* Project object */;
+}

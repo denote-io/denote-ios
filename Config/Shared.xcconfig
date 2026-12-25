@@ -1,0 +1,30 @@
+// Settings for every target. Put your own signing values in Config/Local.xcconfig,
+// which Git ignores (see docs/development.md).
+DENOTE_BUNDLE_ID = dev.mbianchi.denote
+DEVELOPMENT_TEAM =
+
+MARKETING_VERSION = 0.1.0
+CURRENT_PROJECT_VERSION = 1
+
+SDKROOT = iphoneos
+SUPPORTED_PLATFORMS = iphoneos iphonesimulator
+IPHONEOS_DEPLOYMENT_TARGET = 26.0
+TARGETED_DEVICE_FAMILY = 1,2
+ARCHS = arm64
+
+SWIFT_VERSION = 6.0
+SWIFT_APPROACHABLE_CONCURRENCY = YES
+SWIFT_TREAT_WARNINGS_AS_ERRORS = YES
+// Packages build with warnings suppressed, which conflicts with the line above.
+SWIFT_SUPPRESS_WARNINGS = NO
+
+// The C module of the Rust bridge. Tests need it too, to import the app.
+SWIFT_INCLUDE_PATHS = $(SRCROOT)/bridge/include
+
+ALWAYS_SEARCH_USER_PATHS = NO
+CLANG_ENABLE_MODULES = YES
+CODE_SIGN_STYLE = Automatic
+GENERATE_INFOPLIST_FILE = YES
+DEAD_CODE_STRIPPING = YES
+
+#include? "Local.xcconfig"
