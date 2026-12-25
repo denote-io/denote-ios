@@ -47,7 +47,8 @@ jobs:
     runs-on: macos-26
     timeout-minutes: 45
     env:
-      DESTINATION: platform=iOS Simulator,name=iPhone 17,OS=26.5
+      SIMULATOR: iPhone 17
+      SIMULATOR_OS: iOS 26.5
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
@@ -60,6 +61,11 @@ jobs:
       - uses: Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0 # v2.9.3
         with:
           workspaces: bridge
+
+      # A fresh runner can take minutes to register its simulators. Until then xcodebuild
+      # fails with "Unable to find a device".
+      - name: Start the simulator
+        run: scripts/start-simulator.sh "$SIMULATOR" "$SIMULATOR_OS"
 
       - name: Build
         run: |
