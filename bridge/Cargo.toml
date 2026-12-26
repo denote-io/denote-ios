@@ -1,0 +1,27 @@
+[package]
+name = "denote-ios-bridge"
+version = "0.1.0"
+description = "C interface between the Denote iOS app and the shared Denote mobile bridge"
+authors = ["Matteo Bianchi"]
+edition = "2024"
+license = "MIT"
+publish = false
+
+[lib]
+name = "denote_ios_bridge"
+crate-type = ["staticlib", "rlib"]
+
+[dependencies]
+# The JSON bridge over denote-core that Denote for Android runs, pinned to a commit.
+# Both phones share one implementation, and with it one version of the sync engine.
+denote-bridge = { git = "https://github.com/denote-io/denote-android", rev = "20cd70d143f4edf6e93f677fc143fb95f86abc6b" }
+# The SQLite the core already links.
+rusqlite = "0.44.0"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+
+[dev-dependencies]
+tempfile = "3.27.0"
+
+[profile.release]
+lto = "thin"

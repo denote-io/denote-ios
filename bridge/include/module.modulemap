@@ -1,0 +1,4 @@
+module DenoteBridgeFFI {
+    header "denote_bridge.h"
+    export *
+}
