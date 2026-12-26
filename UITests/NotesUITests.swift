@@ -40,8 +40,9 @@ final class NotesUITests: XCTestCase {
         search.buttons.firstMatch.tap()
         if app.buttons["close"].exists { app.buttons["close"].tap() }
 
-        app.staticTexts["Beds.md"].firstMatch.press(forDuration: 1)
-        app.buttons["Move to trash"].tap()
+        // A swipe, because a slow machine can turn a long press into a tap.
+        app.staticTexts["Beds.md"].firstMatch.swipeLeft()
+        app.buttons["Trash"].tap()
         app.alerts.buttons["Move to trash"].tap()
         XCTAssertTrue(app.staticTexts["Nothing here yet"].waitForExistence(timeout: 5))
     }
